@@ -11,6 +11,8 @@ My work focuses on SQL analysis, data cleaning, business intelligence, dashboard
 I'm also expanding my skills in front-end development and AI-enabled analytics.
 
 
+
+
 ## Experience & Professional Development
 
 ### CodeAlpha — Data Analytics Virtual Internship
