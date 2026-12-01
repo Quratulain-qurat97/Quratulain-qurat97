@@ -10,6 +10,20 @@ My work focuses on SQL analysis, data cleaning, business intelligence, dashboard
 
 I'm also expanding my skills in front-end development and AI-enabled analytics.
 
+
+## Experience & Professional Development
+
+### CodeAlpha — Data Analytics Virtual Internship
+**November 2026**
+
+Successfully completed a one-month virtual internship, delivering two projects:
+
+- **Web Scraping:** Collected and organized job listing data using Python.
+- **Bike Sharing Analysis:** Used MySQL to investigate rental trends, weather conditions, temperature, and user behavior.
+
+Received a Certificate of Completion and Letter of Recommendation.
+
+
 ---
 
 ## About
@@ -177,20 +191,6 @@ Data Analytics
 ```
 
 I am building toward a role where strong data analysis and business understanding are combined with modern AI application development.
-
-
-
-## Experience & Professional Development
-
-### CodeAlpha — Data Analytics Virtual Internship
-**November 2026**
-
-Successfully completed a one-month virtual internship, delivering two projects:
-
-- **Web Scraping:** Collected and organized job listing data using Python.
-- **Bike Sharing Analysis:** Used MySQL to investigate rental trends, weather conditions, temperature, and user behavior.
-
-Received a Certificate of Completion and Letter of Recommendation.
 
 ---
 
