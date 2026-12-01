@@ -1,4 +1,4 @@
-# Hello I'm Quratulain UI Ain Tariq
+# Hello I'm Qurat Ul Ain Tariq
 
 ### Junior Data Analyst | SQL | Power BI | Python | Excel
 
@@ -14,12 +14,12 @@ I'm also expanding my skills in front-end development and AI-enabled analytics.
 ## Experience & Professional Development
 
 ### CodeAlpha — Data Analytics Virtual Internship
-**November 2026**
+**November 1 – November 30, 2026**
 
 Successfully completed a one-month virtual internship, delivering two projects:
 
 - **Web Scraping:** Collected and organized job listing data using Python.
-- **Bike Sharing Analysis:** Used MySQL to investigate rental trends, weather conditions, temperature, and user behavior.
+- **Bike Sharing Analysis:** Used MySQL to analyze rental trends across years, months, weekdays, and weather conditions, compare casual and registered users, and perform data quality checks.
 
 Received a Certificate of Completion and Letter of Recommendation.
 
